@@ -2,6 +2,8 @@
 
 Bulk Icons8 search to SVG — paste a JSON list of icon names, browse Icons8 results for every term in one place, and export your picks as optimized SVGs in a ZIP archive or a combined SVG grid ready to paste straight into Figma.
 
+**Live App:** [https://icon-batch-source.vercel.app](https://icon-batch-source.vercel.app)
+
 ## Features
 
 - **Batch search:** Paste a JSON array of icon terms and search Icons8 across all of them at once, with optional style filtering.
